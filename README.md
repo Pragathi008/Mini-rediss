@@ -1,17 +1,8 @@
 # Welcome to My Cpp Redis Server
-***
-
-**Step‑by‑Step Video Tutorial:** Watch the full implementation from start to finish on YouTube:\
-[Build Your Own Redis Server in C++](https://youtube.com/playlist?list=PL6F3pyVdiAkfr4HaJXNrQDviFJNUWahgI&si=145SP0xehVBxciS0) \
-*The full playlist will be available on May 11.*
-
----
 
 ## Task
 A lightweight Redis-compatible in-memory data store written in C++. Supports strings, lists, and hashes, full Redis Serialization Protocol (RESP) parsing, multi-client concurrency, and periodic disk persistence.
-
----
-
+--
 ## Description
 **Name:** `my_redis_server`  
 **Default Port:** `6379`  
@@ -175,8 +166,3 @@ You can verify functionality interactively or via scripts. See the test examples
 
 ---
 
-### The Core Team
-Selcuk Ata Aksoy 
-
-<span><i>Made at <a href='https://qwasar.io'>Qwasar SV -- Software Engineering School</a></i></span>
-<span><img alt='Qwasar SV -- Software Engineering School's Logo' src='https://storage.googleapis.com/qwasar-public/qwasar-logo_50x50.png' width='20px' /></span>
